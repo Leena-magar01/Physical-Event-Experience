@@ -1,0 +1,9 @@
+# Exclude these from the Docker image
+functions/
+node_modules/
+.git/
+.gitignore
+*.ps1
+TODO.md
+Dockerfile
+.dockerignore

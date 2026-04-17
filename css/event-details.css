@@ -1,0 +1,393 @@
+/* ==========================================================================
+   EVENT DETAILS PAGE STYLES
+   ========================================================================== */
+
+.ed-section {
+    margin-bottom: 5rem;
+    position: relative;
+}
+
+.ed-label {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    color: var(--accent-primary);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+/* BANNER */
+.ed-banner {
+    position: relative;
+    padding: 6rem 2rem;
+    border-radius: 24px;
+    margin: 2rem 0 4rem;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 1px solid var(--border-color);
+}
+.ed-banner-bg {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(135deg, rgba(139,92,246,0.1), rgba(59,130,246,0.1)), url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80') center/cover;
+    filter: blur(4px);
+    z-index: 0;
+}
+.ed-banner-overlay {
+    position: relative;
+    z-index: 1;
+    background: rgba(5,5,5,0.7);
+    padding: 3rem;
+    border-radius: 16px;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.1);
+    max-width: 800px;
+}
+.ed-tag {
+    background: var(--gradient-brand);
+    color: white;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 1.5rem;
+}
+.ed-banner-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+.ed-banner-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    margin-top: 1.5rem;
+}
+
+/* ABOUT */
+.ed-about {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    line-height: 1.8;
+    max-width: 800px;
+}
+
+/* HIGHLIGHTS */
+.ed-highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+.ed-highlight-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.ed-highlight-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(139,92,246,0.15);
+}
+.ed-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    display: inline-block;
+    padding: 1rem;
+    background: rgba(255,255,255,0.05);
+    border-radius: 16px;
+}
+
+/* SPEAKERS */
+.ed-speaker-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+.ed-speaker-card {
+    text-align: center;
+}
+.ed-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin: 0 auto 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    font-family: var(--font-heading);
+    color: white;
+    font-weight: bold;
+    border: 4px solid var(--surface-color);
+    box-shadow: 0 0 20px rgba(139,92,246,0.2);
+}
+.ed-spk-name {
+    font-size: 1.3rem;
+    margin-bottom: 0.25rem;
+}
+.ed-spk-role {
+    color: var(--accent-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+.ed-spk-topic {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    font-style: italic;
+}
+
+/* TIMELINE */
+.ed-tabs {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+.ed-tab {
+    background: var(--surface-color);
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+    cursor: pointer;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.ed-tab:hover {
+    background: var(--surface-hover);
+    color: var(--text-primary);
+}
+.ed-tab-active {
+    background: var(--gradient-brand);
+    color: white;
+    border-color: transparent;
+}
+.ed-timeline {
+    position: relative;
+    padding-left: 2rem;
+}
+.ed-timeline::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--border-color);
+}
+.ed-tl-item {
+    position: relative;
+    margin-bottom: 2rem;
+}
+.ed-dot {
+    position: absolute;
+    left: -2rem;
+    top: 1.5rem;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--accent-primary);
+    transform: translateX(-50%);
+    border: 4px solid var(--bg-color);
+}
+.ed-tl-card {
+    padding: 1.5rem 2rem;
+}
+.ed-time {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-family: var(--font-heading);
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+.ed-hidden {
+    display: none;
+}
+
+/* TICKETS */
+.ed-ticket-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+.ed-ticket-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+.ed-ticket-featured {
+    border-color: var(--accent-primary);
+    box-shadow: 0 0 30px rgba(139,92,246,0.1);
+}
+.ed-ticket-badge {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--gradient-brand);
+    color: white;
+    padding: 0.3rem 1rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+.ed-ticket-top {
+    text-align: center;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 2rem;
+}
+.ed-ticket-type {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+}
+.ed-price {
+    font-size: 3.5rem;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    margin: 1rem 0 0;
+}
+.ed-period {
+    color: var(--text-secondary);
+}
+.ed-ticket-features {
+    list-style: none;
+    margin-bottom: 2rem;
+    flex: 1;
+}
+.ed-ticket-features li {
+    margin-bottom: 1rem;
+    color: var(--text-primary);
+}
+.ed-feat-no {
+    color: var(--text-secondary) !important;
+    text-decoration: line-through;
+}
+.ed-ticket-btn {
+    text-align: center;
+    width: 100%;
+}
+
+/* VENUE */
+.ed-venue-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+.ed-venue-card {
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+}
+.ed-venue-card h3 {
+    color: var(--accent-primary);
+    margin-bottom: 0.5rem;
+}
+.ed-map-wrap {
+    height: 100%;
+    min-height: 400px;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+}
+.ed-map {
+    width: 100%;
+    height: 100%;
+    border: none;
+    filter: invert(90%) hue-rotate(180deg) contrast(80%); /* Makes map dark theme */
+}
+
+/* FAQ */
+.ed-faq {
+    margin-top: 2rem;
+    max-width: 800px;
+}
+.ed-faq-item {
+    padding: 0;
+    margin-bottom: 1rem;
+    overflow: hidden;
+}
+.ed-faq-q {
+    width: 100%;
+    background: transparent;
+    border: none;
+    padding: 1.5rem 2rem;
+    text-align: left;
+    color: var(--text-primary);
+    font-size: 1.1rem;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.ed-faq-a {
+    padding: 0 2rem;
+    max-height: 0;
+    opacity: 0;
+    transition: all 0.3s ease;
+    color: var(--text-secondary);
+}
+.ed-faq-open .ed-faq-a {
+    padding: 0 2rem 1.5rem;
+    max-height: 200px;
+    opacity: 1;
+}
+
+/* CONTACT BANNER */
+.ed-contact-banner {
+    text-align: center;
+    padding: 4rem 2rem;
+}
+.ed-contact-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+.ed-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    text-align: left;
+    background: rgba(255,255,255,0.02);
+    padding: 1rem;
+    border-radius: 12px;
+}
+.ed-contact-label {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+.ed-contact-link {
+    color: var(--text-primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+.ed-contact-link:hover {
+    color: var(--accent-primary);
+}
+
+@media (max-width: 768px) {
+    .ed-banner {
+        padding: 4rem 1rem;
+    }
+    .ed-venue-layout {
+        grid-template-columns: 1fr;
+    }
+    .ed-map-wrap {
+        height: 300px;
+    }
+    .ed-banner-title {
+        font-size: 2rem;
+    }
+}
